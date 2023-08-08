@@ -1,1 +1,3 @@
-Welcome to the Meditree_project wiki!
+안녕하세요 :)
+제가 담당한 파트의 코드와 화면 캡처본 입니다.
+오른쪽 사이드바에서 원하는 메뉴를 눌러보세요!
